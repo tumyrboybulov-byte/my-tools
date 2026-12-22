@@ -1,0 +1,257 @@
+https://discord.com/api/v9/science
+Метод запроса
+POST
+Код статуса
+204 No Content
+Удаленный адрес
+162.159.135.232:443
+Правило для URL перехода
+strict-origin-when-cross-origin
+access-control-allow-origin
+https://discord.com
+access-control-expose-headers
+x-science-test
+alt-svc
+h3=":443"; ma=86400
+cf-cache-status
+DYNAMIC
+cf-ray
+a6e108f68ee57c3b-HEL
+content-security-policy
+frame-ancestors 'none'; default-src https://o64374.ingest.sentry.io; report-to csp-sentry; report-uri https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable
+date
+Tue, 22 Dec 2026 18:02:00 GMT
+nel
+{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+priority
+u=1,i
+report-to
+{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=mTHg2Iha4oSBZsbvYVWijNdbkywMLUxJfW7rB%2B7dGKjRCcNlH9MWmx2ODRLuVIHBdLGojilneJ1Lg3f9M%2FwPj%2FquXZ7RYLth2nIDWbaMpVwUnkpkvpqTGdD0gy0X"}]}
+reporting-endpoints
+csp-sentry="https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable"
+server
+cloudflare
+server-timing
+cfExtPri
+strict-transport-security
+max-age=31536000; includeSubDomains; preload
+vary
+Origin, Access-Control-Request-Method, Access-Control-Request-Headers
+via
+1.1 google
+x-content-type-options
+nosniff
+:authority
+discord.com
+:method
+POST
+:path
+/api/v9/science
+:scheme
+https
+accept
+*/*
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+ru,ru-RU;q=0.9,en-US;q=0.8,en;q=0.7
+authorization
+MTU3NTYyMTQxMzUxODQ0Njc2NQ.G_Hov7.1kkKd8Fw8vrGPnbLCeCtnN9qlT3qkxxxA5m18Q
+content-length
+951
+content-type
+application/json
+cookie
+__dcfduid=d644a210a98611f1b4e9e5dd440dbae6; __sdcfduid=d644a211a98611f1b4e9e5dd440dbae644ead5ae1fe2b408e2d99d3f3a99bff91195e1b815ca10f0c8f8e453928fd8d9; _ga=GA1.1.1191650285.1788895928; _ga_Q149DFWHT7=GS2.1.s1788895927$o1$g0$t1788896030$j60$l0$h0; dbind=d8119bac-e6c5-492b-b96b-5f481b5d55f5; __stripe_mid=ad30ebb5-f28b-4526-a0c7-bb01d0099d02d8bfe2; OptanonConsent=isGpcEnabled=0&datestamp=Mon+Dec+21+2026+18%3A29%3A31+GMT%2B0300+(%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D0%BE%D0%B5+%D0%B2%D1%80%D0%B5%D0%BC%D1%8F)&version=202501.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=27a40335-ac7e-4b28-9af5-e5616771a28d&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0&AwaitingReconsent=false; _ga_YL03HBJY7E=GS2.1.s1797868827$o5$g0$t1797868827$j60$l0$h0; _cfuvid=wW9YM.VIhE19O9ceKhrUP0OwxFtGPyGdd4pBTP.w63E-1797960083.2786527-1.0.1.1-gWv9DWAcUfTCqKLlJ1nEkoeVLGr6nsmxSRYvVMCJigE; cf_clearance=CjM-479v7QCkhgTkgkmvqQblIEBLQiQ59bPs2U3SV5-lIOQorCVOAXeO_qd-yuHWGMsEu7Seh_EoiFdRRezMCSSmC0tBgLgyeP7X_r8Su1XVGdk59UM2jaDIo7VwmvVfEvzepSBjWQ69BgVtQdW7vSxJG2FnwsE7QsGYJ9UGPSU-UyOqzh7fUN1z1xa60HYqXXkHz_vKCXrLelkuFpplqtUNnoUOxk8SF7t8pKmGQvl6TVDfv3ufIDMG-vKch1TNMqcv1LVHDAPPfqXX_zBNt5kf2XEiQEM_aFR7ExLUDJeA8Rg9Zl6iDC629E_xd46HLM4V-aUWf7oYe_zR_n5Hn95A9TYT6B5W0vftDyKSoLEpAH9KruzzbRcpFapqV_O6R-sjFQ_UnyebiiHnpxAhJ40AP07yBkm2Vq64XHwIr2lELkkFR61K0QrYF454-B1k0rnoCuemVgftB_CUitNF0jAGLMfe00xhvZi3cimWVL20vZGlRWXx9pkITxs6jIJ4cA4vHz4zbEmIAmC7XRz1outpgTbZ_UelicP47YzEF-pvtbliTsUFM4nfsGjL11UK3o7XHB9D-64_rxKrtcR5s3sxPEGLs7cZGDIfc3CxEMvXPPZdHGC6tE4FNMq3BbMNpWBIBlDdWkzjq77MJWTZHqAckIjMxtzZ8Y3enW4pAb4oLiJOt5RvZcaqa8TSXw6gp-kkau7yMAQpsP2jt4RVcUqajELAzQz0y0zsVgEUH658b4_kQBw87legqnG3hJFMJkvratl3x9olHv8yGIwT6HADUDkSJ23_Dn4-p1eCmoaKioNXqvskPkWBRY3jHhS6BDRwfFcR5NWQ77az53AgZzVuO9xpiDCO-ZN_A86es3gOkY7btJKZR_syx3G_CUSXjp7X6BI; discordUserToken=MTU3NTYyMTQxMzUxODQ0Njc2NQ.G_Hov7.1kkKd8Fw8vrGPnbLCeCtnN9qlT3qkxxxA5m18Q; locale=en-US
+origin
+https://discord.com
+priority
+u=1, i
+referer
+https://discord.com/channels/@me
+sec-ch-ua
+"Google Chrome";v="159", "Not/A)Brand";v="8", "Chromium";v="159"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+empty
+sec-fetch-mode
+cors
+sec-fetch-site
+same-origin
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+x-debug-options
+bugReporterEnabled
+x-discord-locale
+en-US
+x-discord-timezone
+Europe/Moscow
+x-installation-id
+1584994314990260537.ngYTJ-JBW3h5oHXXrlIXvyJyMg4
+x-super-properties
+eyJvcyI6IldpbmRvd3MiLCJicm93c2VyIjoiQ2hyb21lIiwiZGV2aWNlIjoiIiwiZGV2aWNlX21vZGVsX25hbWUiOiIiLCJzeXN0ZW1fbG9jYWxlIjoicnUiLCJoYXNfY2xpZW50X21vZHMiOmZhbHNlLCJicm93c2VyX3VzZXJfYWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU5LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJicm93c2VyX3ZlcnNpb24iOiIxNTkuMC4wLjAiLCJvc192ZXJzaW9uIjoiMTAiLCJyZWZlcnJlciI6Imh0dHBzOi8vZGlzY29yZC5jb20vP2Rpc2NvcmR0b2tlbj13IiwicmVmZXJyaW5nX2RvbWFpbiI6ImRpc2NvcmQuY29tIiwicmVmZXJyZXJfY3VycmVudCI6Imh0dHBzOi8vZGlzY29yZC5jb20vbG9naW4vb25lLXRpbWU/dG9rZW49TVRVM05UWXlNVFF4TXpVeE9EUTBOamMyTlEuSGtoYnJKLlU3azRTaFdXVDhvajJGVEk4VUVfZURnbUMtQnlBU2Z1N0RGSlJFIiwicmVmZXJyaW5nX2RvbWFpbl9jdXJyZW50IjoiZGlzY29yZC5jb20iLCJyZWxlYXNlX2NoYW5uZWwiOiJzdGFibGUiLCJjbGllbnRfYnVpbGRfbnVtYmVyIjo2OTg3MDAsImNsaWVudF9ldmVudF9zb3VyY2UiOm51bGwsImNsaWVudF9sYXVuY2hfaWQiOiIwYTVjZTk0NS0zN2E4LTRhNmMtYjU3MS03N2MzOWFhMmZjZGUiLCJsYXVuY2hfc2lnbmF0dXJlIjoiZGY0ZmEyMDItODUwMS00NjQ5LThmMzAtZWMxMWY0ZThjMmFkIiwiY2xpZW50X2hlYXJ0YmVhdF9zZXNzaW9uX2lkIjoiNzRiZDk2MGEtZjM1OC00ZjQ4LThlOTMtMzUzMGZjNTZjYzI0IiwiY2xpZW50X2FwcF9zdGF0ZSI6InVuZm9jdXNlZCJ9
+
+https://discord.com/api/v9/auth/verify/resend
+Метод запроса
+POST
+Код статуса
+204 No Content
+Удаленный адрес
+162.159.135.232:443
+Правило для URL перехода
+strict-origin-when-cross-origin
+access-control-allow-credentials
+true
+access-control-allow-headers
+Content-Type, Authorization, X-Audit-Log-Reason, X-Track, X-Super-Properties, X-Context-Properties, X-Failed-Requests, X-Fingerprint, X-RPC-Proxy, X-Discord-Locale, X-Discord-Original-MD5, X-Discord-Timezone, X-Discord-TC, X-Debug-Options, x-client-trace-id, If-None-Match, X-Captcha-Key, X-Captcha-Rqtoken, X-Captcha-Session-Id, X-Discord-Resource-Optimization-Level, x-science-test, X-Discord-MFA-Authorization, Range, X-RateLimit-Precision, X-Discord-Features, X-Installation-Id, X-Discord-Trace-Grant, X-Routing-Key, X-Discord-Routing-Cohort
+access-control-allow-methods
+POST, GET, PUT, PATCH, DELETE
+access-control-allow-origin
+https://discord.com
+alt-svc
+h3=":443"; ma=86400
+cf-cache-status
+DYNAMIC
+cf-ray
+a6e10988ad647c3b-HEL
+content-security-policy
+frame-ancestors 'none'; default-src https://o64374.ingest.sentry.io; report-to csp-sentry; report-uri https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable
+content-type
+text/html; charset=utf-8
+date
+Tue, 22 Dec 2026 18:02:23 GMT
+nel
+{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+priority
+u=1,i
+report-to
+{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6Kt572a78bTQ6h0s2hbRDcTDImu07rla9a41Jpoxt4NIPeb8u%2FI4YIXY8VesD7zHwr6DOLtNxdehlGSAAEGZqYELzZsOK0ITNf0APVG8WycUUp87RmeoizrMXz80"}]}
+reporting-endpoints
+csp-sentry="https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable"
+server
+cloudflare
+server-timing
+cfExtPri
+strict-transport-security
+max-age=31536000; includeSubDomains; preload
+vary
+Origin
+via
+1.1 google
+x-content-type-options
+nosniff
+x-discord-features
+email-verification
+:authority
+discord.com
+:method
+POST
+:path
+/api/v9/auth/verify/resend
+:scheme
+https
+accept
+*/*
+accept-encoding
+gzip, deflate, br, zstd
+accept-language
+ru,ru-RU;q=0.9,en-US;q=0.8,en;q=0.7
+authorization
+MTU3NTYyMTQxMzUxODQ0Njc2NQ.G_Hov7.1kkKd8Fw8vrGPnbLCeCtnN9qlT3qkxxxA5m18Q
+content-length
+0
+cookie
+__dcfduid=d644a210a98611f1b4e9e5dd440dbae6; __sdcfduid=d644a211a98611f1b4e9e5dd440dbae644ead5ae1fe2b408e2d99d3f3a99bff91195e1b815ca10f0c8f8e453928fd8d9; _ga=GA1.1.1191650285.1788895928; _ga_Q149DFWHT7=GS2.1.s1788895927$o1$g0$t1788896030$j60$l0$h0; dbind=d8119bac-e6c5-492b-b96b-5f481b5d55f5; __stripe_mid=ad30ebb5-f28b-4526-a0c7-bb01d0099d02d8bfe2; OptanonConsent=isGpcEnabled=0&datestamp=Mon+Dec+21+2026+18%3A29%3A31+GMT%2B0300+(%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D0%BE%D0%B5+%D0%B2%D1%80%D0%B5%D0%BC%D1%8F)&version=202501.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=27a40335-ac7e-4b28-9af5-e5616771a28d&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0&AwaitingReconsent=false; _ga_YL03HBJY7E=GS2.1.s1797868827$o5$g0$t1797868827$j60$l0$h0; _cfuvid=wW9YM.VIhE19O9ceKhrUP0OwxFtGPyGdd4pBTP.w63E-1797960083.2786527-1.0.1.1-gWv9DWAcUfTCqKLlJ1nEkoeVLGr6nsmxSRYvVMCJigE; cf_clearance=CjM-479v7QCkhgTkgkmvqQblIEBLQiQ59bPs2U3SV5-lIOQorCVOAXeO_qd-yuHWGMsEu7Seh_EoiFdRRezMCSSmC0tBgLgyeP7X_r8Su1XVGdk59UM2jaDIo7VwmvVfEvzepSBjWQ69BgVtQdW7vSxJG2FnwsE7QsGYJ9UGPSU-UyOqzh7fUN1z1xa60HYqXXkHz_vKCXrLelkuFpplqtUNnoUOxk8SF7t8pKmGQvl6TVDfv3ufIDMG-vKch1TNMqcv1LVHDAPPfqXX_zBNt5kf2XEiQEM_aFR7ExLUDJeA8Rg9Zl6iDC629E_xd46HLM4V-aUWf7oYe_zR_n5Hn95A9TYT6B5W0vftDyKSoLEpAH9KruzzbRcpFapqV_O6R-sjFQ_UnyebiiHnpxAhJ40AP07yBkm2Vq64XHwIr2lELkkFR61K0QrYF454-B1k0rnoCuemVgftB_CUitNF0jAGLMfe00xhvZi3cimWVL20vZGlRWXx9pkITxs6jIJ4cA4vHz4zbEmIAmC7XRz1outpgTbZ_UelicP47YzEF-pvtbliTsUFM4nfsGjL11UK3o7XHB9D-64_rxKrtcR5s3sxPEGLs7cZGDIfc3CxEMvXPPZdHGC6tE4FNMq3BbMNpWBIBlDdWkzjq77MJWTZHqAckIjMxtzZ8Y3enW4pAb4oLiJOt5RvZcaqa8TSXw6gp-kkau7yMAQpsP2jt4RVcUqajELAzQz0y0zsVgEUH658b4_kQBw87legqnG3hJFMJkvratl3x9olHv8yGIwT6HADUDkSJ23_Dn4-p1eCmoaKioNXqvskPkWBRY3jHhS6BDRwfFcR5NWQ77az53AgZzVuO9xpiDCO-ZN_A86es3gOkY7btJKZR_syx3G_CUSXjp7X6BI; discordUserToken=MTU3NTYyMTQxMzUxODQ0Njc2NQ.G_Hov7.1kkKd8Fw8vrGPnbLCeCtnN9qlT3qkxxxA5m18Q; locale=en-US
+origin
+https://discord.com
+priority
+u=1, i
+referer
+https://discord.com/channels/@me
+sec-ch-ua
+"Google Chrome";v="159", "Not/A)Brand";v="8", "Chromium";v="159"
+sec-ch-ua-mobile
+?0
+sec-ch-ua-platform
+"Windows"
+sec-fetch-dest
+empty
+sec-fetch-mode
+cors
+sec-fetch-site
+same-origin
+user-agent
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+x-debug-options
+bugReporterEnabled
+x-discord-locale
+en-US
+x-discord-timezone
+Europe/Moscow
+x-installation-id
+1584994314990260537.ngYTJ-JBW3h5oHXXrlIXvyJyMg4
+x-super-properties
+eyJvcyI6IldpbmRvd3MiLCJicm93c2VyIjoiQ2hyb21lIiwiZGV2aWNlIjoiIiwiZGV2aWNlX21vZGVsX25hbWUiOiIiLCJzeXN0ZW1fbG9jYWxlIjoicnUiLCJoYXNfY2xpZW50X21vZHMiOmZhbHNlLCJicm93c2VyX3VzZXJfYWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU5LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJicm93c2VyX3ZlcnNpb24iOiIxNTkuMC4wLjAiLCJvc192ZXJzaW9uIjoiMTAiLCJyZWZlcnJlciI6Imh0dHBzOi8vZGlzY29yZC5jb20vP2Rpc2NvcmR0b2tlbj13IiwicmVmZXJyaW5nX2RvbWFpbiI6ImRpc2NvcmQuY29tIiwicmVmZXJyZXJfY3VycmVudCI6Imh0dHBzOi8vZGlzY29yZC5jb20vbG9naW4vb25lLXRpbWU/dG9rZW49TVRVM05UWXlNVFF4TXpVeE9EUTBOamMyTlEuSGtoYnJKLlU3azRTaFdXVDhvajJGVEk4VUVfZURnbUMtQnlBU2Z1N0RGSlJFIiwicmVmZXJyaW5nX2RvbWFpbl9jdXJyZW50IjoiZGlzY29yZC5jb20iLCJyZWxlYXNlX2NoYW5uZWwiOiJzdGFibGUiLCJjbGllbnRfYnVpbGRfbnVtYmVyIjo2OTg3MDAsImNsaWVudF9ldmVudF9zb3VyY2UiOm51bGwsImNsaWVudF9sYXVuY2hfaWQiOiIwYTVjZTk0NS0zN2E4LTRhNmMtYjU3MS03N2MzOWFhMmZjZGUiLCJsYXVuY2hfc2lnbmF0dXJlIjoiZGY0ZmEyMDItODUwMS00NjQ5LThmMzAtZWMxMWY0ZThjMmFkIiwiY2xpZW50X2hlYXJ0YmVhdF9zZXNzaW9uX2lkIjoiNzRiZDk2MGEtZjM1OC00ZjQ4LThlOTMtMzUzMGZjNTZjYzI0IiwiY2xpZW50X2FwcF9zdGF0ZSI6ImZvY3VzZWQifQ==$session = New-Object Microsoft.PowerShell.Commands.WebRequestSession
+$session.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+$session.Cookies.Add((New-Object System.Net.Cookie("__dcfduid", "d644a210a98611f1b4e9e5dd440dbae6", "/", "discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("__sdcfduid", "d644a211a98611f1b4e9e5dd440dbae644ead5ae1fe2b408e2d99d3f3a99bff91195e1b815ca10f0c8f8e453928fd8d9", "/", "discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("_ga", "GA1.1.1191650285.1788895928", "/", ".discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("_ga_Q149DFWHT7", "GS2.1.s1788895927`$o1`$g0`$t1788896030`$j60`$l0`$h0", "/", ".discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("dbind", "d8119bac-e6c5-492b-b96b-5f481b5d55f5", "/", "discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("__stripe_mid", "ad30ebb5-f28b-4526-a0c7-bb01d0099d02d8bfe2", "/", ".discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("OptanonConsent", "isGpcEnabled=0&datestamp=Mon+Dec+21+2026+18%3A29%3A31+GMT%2B0300+(%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C+%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%BD%D0%BE%D0%B5+%D0%B2%D1%80%D0%B5%D0%BC%D1%8F)&version=202501.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=27a40335-ac7e-4b28-9af5-e5616771a28d&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A0%2CC0003%3A0%2CC0004%3A0&AwaitingReconsent=false", "/", ".discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("_ga_YL03HBJY7E", "GS2.1.s1797868827`$o5`$g0`$t1797868827`$j60`$l0`$h0", "/", ".discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("_cfuvid", "wW9YM.VIhE19O9ceKhrUP0OwxFtGPyGdd4pBTP.w63E-1797960083.2786527-1.0.1.1-gWv9DWAcUfTCqKLlJ1nEkoeVLGr6nsmxSRYvVMCJigE", "/", ".discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("cf_clearance", "CjM-479v7QCkhgTkgkmvqQblIEBLQiQ59bPs2U3SV5-lIOQorCVOAXeO_qd-yuHWGMsEu7Seh_EoiFdRRezMCSSmC0tBgLgyeP7X_r8Su1XVGdk59UM2jaDIo7VwmvVfEvzepSBjWQ69BgVtQdW7vSxJG2FnwsE7QsGYJ9UGPSU-UyOqzh7fUN1z1xa60HYqXXkHz_vKCXrLelkuFpplqtUNnoUOxk8SF7t8pKmGQvl6TVDfv3ufIDMG-vKch1TNMqcv1LVHDAPPfqXX_zBNt5kf2XEiQEM_aFR7ExLUDJeA8Rg9Zl6iDC629E_xd46HLM4V-aUWf7oYe_zR_n5Hn95A9TYT6B5W0vftDyKSoLEpAH9KruzzbRcpFapqV_O6R-sjFQ_UnyebiiHnpxAhJ40AP07yBkm2Vq64XHwIr2lELkkFR61K0QrYF454-B1k0rnoCuemVgftB_CUitNF0jAGLMfe00xhvZi3cimWVL20vZGlRWXx9pkITxs6jIJ4cA4vHz4zbEmIAmC7XRz1outpgTbZ_UelicP47YzEF-pvtbliTsUFM4nfsGjL11UK3o7XHB9D-64_rxKrtcR5s3sxPEGLs7cZGDIfc3CxEMvXPPZdHGC6tE4FNMq3BbMNpWBIBlDdWkzjq77MJWTZHqAckIjMxtzZ8Y3enW4pAb4oLiJOt5RvZcaqa8TSXw6gp-kkau7yMAQpsP2jt4RVcUqajELAzQz0y0zsVgEUH658b4_kQBw87legqnG3hJFMJkvratl3x9olHv8yGIwT6HADUDkSJ23_Dn4-p1eCmoaKioNXqvskPkWBRY3jHhS6BDRwfFcR5NWQ77az53AgZzVuO9xpiDCO-ZN_A86es3gOkY7btJKZR_syx3G_CUSXjp7X6BI", "/", ".discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("discordUserToken", "MTU3NTYyMTQxMzUxODQ0Njc2NQ.G_Hov7.1kkKd8Fw8vrGPnbLCeCtnN9qlT3qkxxxA5m18Q", "/", "discord.com")))
+$session.Cookies.Add((New-Object System.Net.Cookie("locale", "en-US", "/", "discord.com")))
+Invoke-WebRequest -UseBasicParsing -Uri "https://discord.com/api/v9/science" `
+-Method "POST" `
+-WebSession $session `
+-Headers @{
+"authority"="discord.com"
+  "method"="POST"
+  "path"="/api/v9/science"
+  "scheme"="https"
+  "accept"="*/*"
+  "accept-encoding"="gzip, deflate, br, zstd"
+  "accept-language"="ru,ru-RU;q=0.9,en-US;q=0.8,en;q=0.7"
+  "authorization"="MTU3NTYyMTQxMzUxODQ0Njc2NQ.G_Hov7.1kkKd8Fw8vrGPnbLCeCtnN9qlT3qkxxxA5m18Q"
+  "origin"="https://discord.com"
+  "priority"="u=1, i"
+  "referer"="https://discord.com/channels/@me"
+  "sec-ch-ua"="`"Google Chrome`";v=`"159`", `"Not/A)Brand`";v=`"8`", `"Chromium`";v=`"159`""
+  "sec-ch-ua-mobile"="?0"
+  "sec-ch-ua-platform"="`"Windows`""
+  "sec-fetch-dest"="empty"
+  "sec-fetch-mode"="cors"
+  "sec-fetch-site"="same-origin"
+  "x-debug-options"="bugReporterEnabled"
+  "x-discord-locale"="en-US"
+  "x-discord-timezone"="Europe/Moscow"
+  "x-installation-id"="1584994314990260537.ngYTJ-JBW3h5oHXXrlIXvyJyMg4"
+  "x-super-properties"="eyJvcyI6IldpbmRvd3MiLCJicm93c2VyIjoiQ2hyb21lIiwiZGV2aWNlIjoiIiwiZGV2aWNlX21vZGVsX25hbWUiOiIiLCJzeXN0ZW1fbG9jYWxlIjoicnUiLCJoYXNfY2xpZW50X21vZHMiOmZhbHNlLCJicm93c2VyX3VzZXJfYWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU5LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJicm93c2VyX3ZlcnNpb24iOiIxNTkuMC4wLjAiLCJvc192ZXJzaW9uIjoiMTAiLCJyZWZlcnJlciI6Imh0dHBzOi8vZGlzY29yZC5jb20vP2Rpc2NvcmR0b2tlbj13IiwicmVmZXJyaW5nX2RvbWFpbiI6ImRpc2NvcmQuY29tIiwicmVmZXJyZXJfY3VycmVudCI6Imh0dHBzOi8vZGlzY29yZC5jb20vbG9naW4vb25lLXRpbWU/dG9rZW49TVRVM05UWXlNVFF4TXpVeE9EUTBOamMyTlEuSGtoYnJKLlU3azRTaFdXVDhvajJGVEk4VUVfZURnbUMtQnlBU2Z1N0RGSlJFIiwicmVmZXJyaW5nX2RvbWFpbl9jdXJyZW50IjoiZGlzY29yZC5jb20iLCJyZWxlYXNlX2NoYW5uZWwiOiJzdGFibGUiLCJjbGllbnRfYnVpbGRfbnVtYmVyIjo2OTg3MDAsImNsaWVudF9ldmVudF9zb3VyY2UiOm51bGwsImNsaWVudF9sYXVuY2hfaWQiOiIwYTVjZTk0NS0zN2E4LTRhNmMtYjU3MS03N2MzOWFhMmZjZGUiLCJsYXVuY2hfc2lnbmF0dXJlIjoiZGY0ZmEyMDItODUwMS00NjQ5LThmMzAtZWMxMWY0ZThjMmFkIiwiY2xpZW50X2hlYXJ0YmVhdF9zZXNzaW9uX2lkIjoiNzRiZDk2MGEtZjM1OC00ZjQ4LThlOTMtMzUzMGZjNTZjYzI0IiwiY2xpZW50X2FwcF9zdGF0ZSI6ImZvY3VzZWQifQ=="
+} `
+-ContentType "application/json" `
+-Body "{`"token`":`"MTU3NTYyMTQxMzUxODQ0Njc2NQ.SZX3M25RgiPC91eaJoylhNDSOhc`",`"events`":[{`"type`":`"network_action_user_verify_resend`",`"properties`":{`"client_track_timestamp`":1797962542558,`"client_heartbeat_session_id`":`"74bd960a-f358-4f48-8e93-3530fc56cc24`",`"event_sequence_number`":42,`"status_code`":204,`"url`":`"/auth/verify/resend`",`"request_method`":`"post`",`"location`":`"impression_friends`",`"location_page`":`"impression_friends`",`"location_section`":`"impression_user_action_required`",`"client_performance_memory`":0,`"accessibility_features`":524546,`"rendered_locale`":`"en-US`",`"uptime_app`":35,`"launch_signature`":`"df4fa202-8501-4649-8f30-ec11f4e8c2ad`",`"client_rtc_state`":`"DISCONNECTED`",`"client_app_state`":`"focused`",`"client_viewport_width`":1049,`"client_viewport_height`":926,`"client_uuid`":`"rRBE3VO73RU2M5EICKXqnqIBAAAlAAAA`",`"client_send_timestamp`":1797962542559}}]}"fetch("https://discord.com/api/v9/science", {
+  "headers": {
+    "accept": "*/*",
+    "accept-language": "ru,ru-RU;q=0.9,en-US;q=0.8,en;q=0.7",
+    "authorization": "MTU3NTYyMTQxMzUxODQ0Njc2NQ.G_Hov7.1kkKd8Fw8vrGPnbLCeCtnN9qlT3qkxxxA5m18Q",
+    "content-type": "application/json",
+    "priority": "u=1, i",
+    "x-debug-options": "bugReporterEnabled",
+    "x-discord-locale": "en-US",
+    "x-discord-timezone": "Europe/Moscow",
+    "x-installation-id": "1584994314990260537.ngYTJ-JBW3h5oHXXrlIXvyJyMg4",
+    "x-super-properties": "eyJvcyI6IldpbmRvd3MiLCJicm93c2VyIjoiQ2hyb21lIiwiZGV2aWNlIjoiIiwiZGV2aWNlX21vZGVsX25hbWUiOiIiLCJzeXN0ZW1fbG9jYWxlIjoicnUiLCJoYXNfY2xpZW50X21vZHMiOmZhbHNlLCJicm93c2VyX3VzZXJfYWdlbnQiOiJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU5LjAuMC4wIFNhZmFyaS81MzcuMzYiLCJicm93c2VyX3ZlcnNpb24iOiIxNTkuMC4wLjAiLCJvc192ZXJzaW9uIjoiMTAiLCJyZWZlcnJlciI6Imh0dHBzOi8vZGlzY29yZC5jb20vP2Rpc2NvcmR0b2tlbj13IiwicmVmZXJyaW5nX2RvbWFpbiI6ImRpc2NvcmQuY29tIiwicmVmZXJyZXJfY3VycmVudCI6Imh0dHBzOi8vZGlzY29yZC5jb20vbG9naW4vb25lLXRpbWU/dG9rZW49TVRVM05UWXlNVFF4TXpVeE9EUTBOamMyTlEuSGtoYnJKLlU3azRTaFdXVDhvajJGVEk4VUVfZURnbUMtQnlBU2Z1N0RGSlJFIiwicmVmZXJyaW5nX2RvbWFpbl9jdXJyZW50IjoiZGlzY29yZC5jb20iLCJyZWxlYXNlX2NoYW5uZWwiOiJzdGFibGUiLCJjbGllbnRfYnVpbGRfbnVtYmVyIjo2OTg3MDAsImNsaWVudF9ldmVudF9zb3VyY2UiOm51bGwsImNsaWVudF9sYXVuY2hfaWQiOiIwYTVjZTk0NS0zN2E4LTRhNmMtYjU3MS03N2MzOWFhMmZjZGUiLCJsYXVuY2hfc2lnbmF0dXJlIjoiZGY0ZmEyMDItODUwMS00NjQ5LThmMzAtZWMxMWY0ZThjMmFkIiwiY2xpZW50X2hlYXJ0YmVhdF9zZXNzaW9uX2lkIjoiNzRiZDk2MGEtZjM1OC00ZjQ4LThlOTMtMzUzMGZjNTZjYzI0IiwiY2xpZW50X2FwcF9zdGF0ZSI6ImZvY3VzZWQifQ=="
+  },
+  "referrer": "https://discord.com/channels/@me",
+  "body": "{\"token\":\"MTU3NTYyMTQxMzUxODQ0Njc2NQ.SZX3M25RgiPC91eaJoylhNDSOhc\",\"events\":[{\"type\":\"network_action_user_verify_resend\",\"properties\":{\"client_track_timestamp\":1797962542558,\"client_heartbeat_session_id\":\"74bd960a-f358-4f48-8e93-3530fc56cc24\",\"event_sequence_number\":42,\"status_code\":204,\"url\":\"/auth/verify/resend\",\"request_method\":\"post\",\"location\":\"impression_friends\",\"location_page\":\"impression_friends\",\"location_section\":\"impression_user_action_required\",\"client_performance_memory\":0,\"accessibility_features\":524546,\"rendered_locale\":\"en-US\",\"uptime_app\":35,\"launch_signature\":\"df4fa202-8501-4649-8f30-ec11f4e8c2ad\",\"client_rtc_state\":\"DISCONNECTED\",\"client_app_state\":\"focused\",\"client_viewport_width\":1049,\"client_viewport_height\":926,\"client_uuid\":\"rRBE3VO73RU2M5EICKXqnqIBAAAlAAAA\",\"client_send_timestamp\":1797962542559}}]}",
+  "method": "POST",
+  "mode": "cors",
+  "credentials": "include"
+});
